@@ -190,7 +190,7 @@ Kedd,2026-12-29,Cross Training,17:15-18:15,Gerencsér Ágnes,nyugati
 Kedd,2026-12-29,Pilates,17:45-18:45,Kocsis Kata,nyugati
 Szerda,2026-12-30,Alakformáló,17:00-18:00,Borbély Beatrix,nyugati
 Szerda,2026-12-30,Funkcionális köredzés,17:15-18:15,Balog Bíborka Bella ,nyugati
-Szerda,2026-12-30,Indoor Cycling ICG,17:30-18:30,Veres Ágnes,nyugati
+Szerda,2026-12-30,Indoor Cycling ICG,17:30-18:30,Horváth Laura,nyugati
 Szerda,2026-12-30,Pilates,17:45-18:45,Antal Laura HU/EN,nyugati
 Szombat,2027-01-02,Alakformáló,17:00-18:00,Berki Betti ,nyugati
 Szombat,2027-01-02,Indoor Cycling ICG,17:00-18:00,Horváth Laura,nyugati
@@ -215,7 +215,6 @@ Hétfő,2026-12-28,Cross Training,19:15-20:15,Serrano Gergő HU/EN,nyugati
 Hétfő,2026-12-28,Indoor Cycling ICG,19:30-20:30,Veres Ágnes,nyugati
 Hétfő,2026-12-28,Flow jóga,19:45-20:45,Szabó Júlia,nyugati
 Kedd,2026-12-29,Zsírégető,19:00-20:00,Berki Betti ,nyugati
-Kedd,2026-12-29,Funkcionális köredzés,19:15-20:15,Veres Zsuzsa,nyugati
 Kedd,2026-12-29,Pilates,19:45-20:45,Ajanidisz Teodóra,nyugati
 Szerda,2026-12-30,Alakformáló,19:00-20:00,Szalay Alexandra,nyugati
 Szerda,2026-12-30,Funkcionális köredzés,19:15-20:15,Fábián Roland,nyugati
@@ -344,13 +343,13 @@ Szombat,2027-01-02,Cross Training,10:30-11:45,Gerencsér Ágnes,corvin
 Vasárnap,2027-01-03,Alakformáló,10:00-11:00,Gyurkovics Anikó HU/EN,corvin
 Vasárnap,2027-01-03,Indoor Cycling ICG,10:00-11:00,Szabó Nahid HU/EN,corvin
 Vasárnap,2027-01-03,Hot Iron II,10:30-11:30,Molnár Dani,corvin
-Hétfő,2026-12-28,Giryafit,11:00-12:00,Sas Eszter,corvin
+Hétfő,2026-12-28,Hot Iron Cross,11:00-12:00,Radácsy Petra,corvin
 Szerda,2026-12-30,Giryafit,11:00-12:00,Sas Eszter,corvin
 Csütörtök,2026-12-31,Hot Iron,11:00-12:00,Radácsy Petra,corvin
 Vasárnap,2027-01-03,Kangoo,11:00-12:30,Gyurkovics Anikó HU/EN,corvin
 Vasárnap,2027-01-03,Funkcionális köredzés,11:30-12:30,Szabó Nahid HU/EN,corvin
 Hétfő,2026-12-28,Pilates,12:00-13:00,Nagy Vivien,corvin
-Hétfő,2026-12-28,TRX,12:30-13:30,Sas Eszter,corvin
+Hétfő,2026-12-28,Hot Iron II,12:30-13:30,Radácsy Petra,corvin
 Kedd,2026-12-29,Funkcionális köredzés,12:00-13:00,Kalamár Eszter,corvin
 Szerda,2026-12-30,Cross Training,12:00-13:00,Sas Eszter,corvin
 Szerda,2026-12-30,Gerinctorna,12:00-13:00,Dézsi Petra,corvin
@@ -404,7 +403,7 @@ Kedd,2026-12-29,Indoor Cycling ICG,19:30-20:30,Molnár Tibor  HU/EN/DE,corvin
 Kedd,2026-12-29,TRX köredzés,19:30-20:30,Majoros Anikó,corvin
 Szerda,2026-12-30,Kangoo,19:00-20:00,Gyurkovics Anikó HU/EN,corvin
 Szerda,2026-12-30,Gerinctorna+stretching.,19:15-20:15,Kocsis Kata,corvin
-Szerda,2026-12-30,Funkcionális köredzés,19:30-20:30,Veres Zsuzsa,corvin
+Szerda,2026-12-30,Hot Iron Cross,19:30-20:30,Radácsy Petra,corvin
 Szerda,2026-12-30,Indoor Cycling ICG,19:30-20:30,Szabó Nahid HU/EN,corvin
 Vasárnap,2027-01-03,Szauna felöntés,19:30-19:50,Szaunamester Corvin,corvin
 Hétfő,2026-12-28,Alakformáló,20:00-21:00,Gyurkovics Anikó HU/EN,corvin
@@ -517,7 +516,6 @@ Kedd,2026-12-29,Pilates,17:45-18:45,Antal Laura HU/EN,etele
 Szerda,2026-12-30,Alakformáló,17:00-18:00,Szabó Csenge,etele
 Szerda,2026-12-30,Indoor Cycling ICG,17:15-18:15,Olléh Péter,etele
 Szerda,2026-12-30,Funkcionális köredzés,17:30-18:30,Majoros Anikó,etele
-Szerda,2026-12-30,Jóga,17:45-18:45,Veres Zsuzsa,etele
 Szombat,2027-01-02,Dinamikus pilates,17:00-18:00,Szalma Borka,etele
 Vasárnap,2027-01-03,Zumba,17:00-18:00,Oli Renáta,etele
 Vasárnap,2027-01-03,Indoor Cycling ICG,17:15-18:30,Szőcs Gabi HU/EN,etele
@@ -604,6 +602,7 @@ Szerda,2026-12-30,Hot Iron Cross,18:00-19:00,Szalka Andi,vaci35
 Szerda,2026-12-30,Cross Training,18:15-19:15,Kempelen Zita,vaci35
 Szombat,2027-01-02,Hot Iron I,18:00-19:00,Veres Ágnes,vaci35
 Vasárnap,2027-01-03,Alakformáló,18:00-19:00,Nagy Vivien,vaci35
+Vasárnap,2027-01-03,TRX köredzés,18:15-19:15,Serrano Gergő HU/EN,vaci35
 Hétfő,2026-12-28,Zsírégető,19:00-20:00,Molnár Dani,vaci35
 Kedd,2026-12-29,Zsákos köredzés,19:00-20:00,Takács Henriett,vaci35
 Kedd,2026-12-29,Hot Iron Cross,19:00-20:00,Veres Ágnes,vaci35
